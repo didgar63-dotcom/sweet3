@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "slug": "classic-chocolate-cake",
+    "name": "کیک شکلاتی کلاسیک",
+    "short": "شکلاتی خالص با بافت مرطوب و کرم گاناش",
+    "price": 550000,
+    "image": "/images/cake1.jpg"
+  },
+  {
+    "id": 2,
+    "slug": "pistachio-drip-cake",
+    "name": "کیک پسته‌ای لاکچری",
+    "short": "کیک اسفنجی با کرم پسته و تزئینات طلا خوراکی",
+    "price": 1250000,
+    "image": "/images/cake2.jpg"
+  },
+  {
+    "id": 3,
+    "slug": "lemon-vanilla-cake",
+    "name": "کیک لیمو و وانیل",
+    "short": "طعم تازه و ترش-شیرین، مناسب مهمانی‌ها",
+    "price": 620000,
+    "image": "/images/cake3.jpg"
+  }
+]
